@@ -13,6 +13,7 @@ use ethers::{
 };
 use dotenv::dotenv;
 use eyre::eyre;
+
 use std::io::{BufRead, BufReader};
 use std::str::FromStr;
 use std::sync::Arc;
@@ -76,3 +77,4 @@ fn read_secret_from_file(fpath: &str) -> eyre::Result<String> {
     buf_reader.read_line(&mut secret)?;
     Ok(secret.trim().to_string())
 }
+
